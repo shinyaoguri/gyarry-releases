@@ -2,16 +2,16 @@
   <img src="icon.png" width="128" height="128" alt="Gyarry のアイコン">
   <h1>Gyarry</h1>
   <p>動画を落とすだけで、変換してアップロードする Mac アプリ</p>
-  <p><a href="https://github.com/shinyaoguri/gyarry-releases/releases/latest/download/Gyarry.zip"><b>ダウンロード</b></a> ・ <a href="https://github.com/shinyaoguri/gyarry-releases/releases/latest">変更内容</a></p>
+  <p><a href="https://github.com/shinyaoguri/gyarry-releases/releases/latest/download/Gyarry.dmg"><b>ダウンロード</b></a> ・ <a href="https://github.com/shinyaoguri/gyarry-releases/releases/latest">変更内容</a></p>
 </div>
 
 ## インストール
 
 macOS 26 以上の Apple Silicon の Mac で動きます。
 
-1. [Gyarry.zip](https://github.com/shinyaoguri/gyarry-releases/releases/latest/download/Gyarry.zip) をダウンロードして開く
-2. 出てきた `Gyarry.app` を「アプリケーション」フォルダへ移す
-3. `Gyarry.app` を開く。インターネットから入手したアプリだという確認が出たら、「開く」を押す
+1. [Gyarry.dmg](https://github.com/shinyaoguri/gyarry-releases/releases/latest/download/Gyarry.dmg) をダウンロードして開く
+2. `Gyarry` を「アプリケーション」へドラッグする
+3. 「アプリケーション」の `Gyarry` を開く。インターネットから入手したアプリだという確認が出たら、「開く」を押す
 
 ## 使い方
 
